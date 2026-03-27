@@ -1,0 +1,23 @@
+/* RESET ROOT CONTAINER */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* REMOVE CENTER ALIGN FROM EVERYTHING */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+/* REMOVE OLD VITE STYLES COMPLETELY */
+.logo,
+.card,
+.read-the-docs {
+  display: none;
+}

@@ -1,0 +1,258 @@
+/* ================= FRONT PAGE LAYOUT ================= */
+
+.frontpage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #0f172a, #0b1220);
+  color: white;
+}
+
+/* LEFT SIDE */
+
+.front-left {
+  flex: 1;
+  max-width: 600px;
+}
+
+.front-left h1 {
+  font-size: 3.5rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.front-left p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 40px;
+}
+
+/* BUTTONS */
+
+.front-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.5);
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid #3b82f6;
+}
+
+/* RIGHT SIDE IMAGE */
+
+.front-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.front-logo {
+  width: 500px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 60px rgba(59, 130, 246, 0.4));
+  transition: 0.4s ease;
+}
+
+.front-logo:hover {
+  transform: scale(1.05);
+}
+/* ================= AUTH PAGES LAYOUT ================= */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0f172a);
+  color: white;
+}
+
+/* LEFT SIDE */
+.left-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+/* HERO TEXT */
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  color: #cbd5e1;
+  margin-bottom: 40px;
+}
+
+/* AUTH CARD */
+.auth-card {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+.input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.05);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input:focus {
+  border: 1px solid #6366f1;
+  box-shadow: 0 0 10px #6366f1;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #6366f1, #38bdf8);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* SWITCH LINK */
+.switch-link {
+  margin-top: 20px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.switch-link:hover {
+  color: #38bdf8;
+}
+
+/* RIGHT SIDE IMAGE */
+.right-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+}
+
+.auth-logo {
+  width: 400px;
+  max-width: 90%;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.6));
+}
+/* DASHBOARD CONTAINER */
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* LEFT SIDE */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-logo {
+  width: 45px;
+  margin-right: 20px;
+}
+
+.nav-item {
+  cursor: pointer;
+  color: #cbd5e1;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-item:hover {
+  color: #38bdf8;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  gap: 30px;
+}
+
+.logout {
+  color: #f87171;
+}
+
+.logout:hover {
+  color: #ef4444;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  padding: 50px;
+}
+
+/* STATS GRID */
+.stats-grid {
+  display: flex;
+  gap: 30px;
+}
