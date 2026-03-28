@@ -1,8 +1,12 @@
 import React from "react";
 
-export default function TaskBoard({ teams, setTeams }) {
+export default function TaskBoard({
+  teams,
+  setTeams,
+  completedTasks,
+  setCompletedTasks,
+}) {
 
-  // Collect all tasks from all teams
   const allTasks = teams.flatMap((team) =>
     team.members.flatMap((member) =>
       member.tasks.map((task, index) => ({
@@ -14,17 +18,31 @@ export default function TaskBoard({ teams, setTeams }) {
     )
   );
 
-  // Remove task when clicked (completed)
-  const completeTask = (teamName, memberName, taskIndex) => {
+  const completeTask = (task) => {
+
+    const completionTime = new Date().toLocaleTimeString();
+
+    // ✅ store completed task with time
+    setCompletedTasks([
+      ...completedTasks,
+      {
+        ...task,
+        completedAt: completionTime,
+      },
+    ]);
+
+    // ✅ remove from active tasks
     const updated = teams.map((team) => {
-      if (team.name === teamName) {
+      if (team.name === task.teamName) {
         return {
           ...team,
           members: team.members.map((member) => {
-            if (member.name === memberName) {
+            if (member.name === task.memberName) {
               return {
                 ...member,
-                tasks: member.tasks.filter((_, i) => i !== taskIndex),
+                tasks: member.tasks.filter(
+                  (_, i) => i !== task.taskIndex
+                ),
               };
             }
             return member;
@@ -48,9 +66,7 @@ export default function TaskBoard({ teams, setTeams }) {
           key={index}
           className="glass-card"
           style={{ marginBottom: "15px", cursor: "pointer" }}
-          onClick={() =>
-            completeTask(task.teamName, task.memberName, task.taskIndex)
-          }
+          onClick={() => completeTask(task)}
         >
           <h3>{task.title}</h3>
           <p>Team: {task.teamName}</p>
